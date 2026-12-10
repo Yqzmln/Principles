@@ -1,6 +1,6 @@
 # Art of Runway
 ## By Yazmin Molina 
-###Art of Runway clothing is carefully constructed and neatly put together. 
+### Art of Runway clothing is carefully constructed and neatly put together. 
 Our elegant dresses are made from organic cotton, organic silkrecycled 
 chiffon and silk satin, providing soft, breathable materials that keep your 
 skin comfortable. We choose sustainable materials that are natural, 
